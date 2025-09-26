@@ -1,26 +1,24 @@
 import { memo } from 'react';
 import ThemeToggle from './ThemeToggle';
 
-const Header = memo(
-    function Header() {
-        const style = {
-            padding: "10px 5px",
-            borderBottom: "1px solid",
-            marginBottom: "10px",
-            display: "flex",
-            gap: "5px",
-            justifyContent: "flex-end",
-        };
+function Header() {
+    const style = {
+        padding: "10px 5px",
+        borderBottom: "1px solid",
+        marginBottom: "10px",
+        display: "flex",
+        gap: "5px",
+        justifyContent: "flex-end",
+    };
 
-        return (
-            <header style={style}>
-                <button>Products</button>
-                <button>Services</button>
-                <button>Pricing</button>
-                <ThemeToggle/>
-            </header>
-        )
-    }
-)
+    return (
+        <header style={style}>
+            <button>Products</button>
+            <button>Services</button>
+            <button>Pricing</button>
+            <ThemeToggle/>
+        </header>
+    )
+}
 
 export default Header;
