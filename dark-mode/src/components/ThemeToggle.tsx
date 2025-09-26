@@ -1,8 +1,9 @@
-import { useContext } from 'react';
+import { useContextSelector } from "use-context-selector";
 import { DarkModeContext } from '../context/ThemeContext';
 
 const ThemeToggle = () => {
-    const { darkMode, toggleDarkMode } = useContext(DarkModeContext);
+    const darkMode = useContextSelector(DarkModeContext, (ctx) => ctx.darkMode);
+    const toggleDarkMode = useContextSelector(DarkModeContext, (ctx) => ctx.toggleDarkMode);
 
     return (
         <button onClick={toggleDarkMode}>

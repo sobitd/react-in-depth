@@ -1,10 +1,12 @@
-import { createContext, useState, useEffect, ReactNode } from "react";
-
+import { useState, useEffect } from "react";
+import type { ReactNode } from "react";
+import { createContext } from "use-context-selector";
 interface ThemeContextType {
-  darkMode: boolean;
-  toggleDarkMode: () => void;
+    darkMode: boolean;
+    toggleDarkMode: () => void;
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const DarkModeContext = createContext<ThemeContextType>({
     darkMode: false,
     toggleDarkMode: () => {},
@@ -23,7 +25,7 @@ export const ThemeProvider = ({ children }: Props) => {
     );
 
     useEffect(() => {
-        localStorage.setItem('dark-mode', darkMode);
+        localStorage.setItem('dark-mode', String(darkMode));
         document.body.className = darkMode ? 'dark-mode' : '';
     }, [darkMode]);
 
