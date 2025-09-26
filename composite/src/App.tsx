@@ -71,7 +71,7 @@ function App() {
       <h2>Side</h2>
       <RadioGroup name="side" onChange={onChange("side")}>
         <RadioGroup.Option icon="" value="avocado">Avocado</RadioGroup.Option>
-        <RadioGroup.Option value="bacon"  icon="🥓">
+        <RadioGroup.Option icon="🥓" value="bacon">
             Bacon <em>(+ $0.99)</em>
         </RadioGroup.Option>
       </RadioGroup>
